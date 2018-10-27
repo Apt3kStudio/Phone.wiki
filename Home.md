@@ -16,7 +16,7 @@ Lucidchart:
 [Flowchar 3]
 
 ***
-**Project Main Goal**
+### **Project Main Goal**
 
 To develop the tools that would allow us to measure, locate and alert from extreme close distance while having the infrastructure to store, protect, and analyze data.
 
@@ -26,7 +26,7 @@ To develop the tools that would allow us to measure, locate and alert from extre
 
 
 
-### Technology
+# ### Technology
 * Blue
 
 
