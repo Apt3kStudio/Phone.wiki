@@ -17,6 +17,7 @@ Lucidchart:
 
 ***
 **Project Main Goal**
+
 To develop the tools that would allow us to measure, locate and alert from extremely short distance while having the infrastructure to store, protect, and analyze data.
 
 * **Phone**: To carry out the functions needed for the watch and web goal while serving as well as a Control and  Receive.
