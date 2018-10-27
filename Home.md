@@ -8,14 +8,21 @@ Workflowy:
 
 ***
 Lucidchart:
+[Home](https://www.lucidchart.com/documents#docs?folder_id=home&browser=icon&sort=saved-desc)
+||
+[Flowchar 1]
+||
+[Flowchar 2]
+||
+[Flowchar 3]
 
 ***
 Projects: 
 
 [Phone](https://github.com/Apt3kStudio/Phone)
-|
+||
 [Watch](https://github.com/Apt3kStudio/Watch)
-|
+||
 [Web](https://github.com/Apt3kStudio/Web)
 
 Pages:
