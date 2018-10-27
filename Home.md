@@ -24,7 +24,8 @@ To develop the tools that would allow us to measure, locate and alert from extre
 * **Watch**: to alert user when they leave a phone behind or other important items at a extreme short distance (1 to 10 feet).
 * **Web**: service as the platform with the infrastructure to store, protect, and analyze data.
 
-# Technology
+
+Technology
 * Blue
 
 
