@@ -26,6 +26,6 @@ To develop the tools that would allow us to measure, locate and alert from extre
 
 
 # Technology
-* Blue
+Blue
 
 
