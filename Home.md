@@ -20,7 +20,6 @@ Lucidchart:
 
 To develop the tools that would allow us to measure, locate and alert from extreme close distance while having the infrastructure to store, protect, and analyze data.
 
-* **Phone**: To carry out the functions needed for the watch and web goal while serving as well as a Control and  Receive.
-
+* **Phone**: to carry out the functions needed for the watch and web to succeed while serving a Control and Receiver as well as.
 * **Watch**: To alert user when they leave a phone behind or other important items at a short distance (1 to 10 feet).
 * **Web**: Service as the platform with the infrastructure to store, protect, and analyze data.
