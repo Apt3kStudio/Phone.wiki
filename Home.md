@@ -27,6 +27,7 @@ To develop the tools that would allow us to measure, locate and alert from extre
 ### Technology
 * Bluetooth
 * Internet
-* Wifi
+* GPS
+* Wifi (maybe)
 
 
