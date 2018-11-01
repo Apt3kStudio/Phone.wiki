@@ -19,4 +19,4 @@ The example application is open source and available on GitHub. Developers can m
 
 
 ### Videos:
-[Xamarin conference, they talk about routing](https://m.youtube.com/watch?v=ZLN8spxSVDg)
+* [Xamarin conference, they talk about routing](https://m.youtube.com/watch?v=ZLN8spxSVDg)
