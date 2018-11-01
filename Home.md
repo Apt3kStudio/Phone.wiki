@@ -9,7 +9,7 @@ Workflowy:
 Lucidchart:
 [Home](https://www.lucidchart.com/documents#docs?folder_id=home&browser=icon&sort=saved-desc)
 |
-[Projuct Concept](https://www.lucidchart.com/documents/edit/a7150f89-7739-492a-bf5c-4aff231cf200/0)
+[Project Concept](https://www.lucidchart.com/documents/edit/a7150f89-7739-492a-bf5c-4aff231cf200/0)
 |
 [Flowchar 2]
 |
