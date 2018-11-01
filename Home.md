@@ -25,6 +25,8 @@ To develop the tools that would allow us to measure, locate and alert from extre
 * **Web**: service as the platform with the infrastructure to store, protect, and analyze data.
 
 ### Technology
-* Blue
+* Bluetooth
+* Internet
+* Wifi
 
 
