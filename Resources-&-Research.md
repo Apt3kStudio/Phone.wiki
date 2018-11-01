@@ -20,4 +20,7 @@ The example application is open source and available on GitHub. Developers can m
 
 ### Videos:
 * [Xamarin conference](https://m.youtube.com/watch?v=ZLN8spxSVDg) they talk about routing
-* [The Coin Watch - XY Oracle Network](https://youtu.be/uS8yZDbgMvU) - Take a look inside XY Oracle network to see how they are bridging the gap between blockchain and the real world. This company is using Beacons to the next level. They integrate Bluetooth, GPS, Internet communication with their Beacons. 
+* [The Coin Watch - XY Oracle Network](https://youtu.be/uS8yZDbgMvU) - Take a look inside XY Oracle network to see how they are bridging the gap between blockchain and the real world. This company is using Beacons to the next level. They integrate Bluetooth, GPS, and Internet capability communication to their Beacons. They soon will have their own network satellite. 
+
+### Technologies
+* [Satellite navigation](https://www.explainthatstuff.com/howgpsworks.html)
