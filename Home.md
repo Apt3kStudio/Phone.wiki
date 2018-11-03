@@ -1,5 +1,5 @@
 Workflowy: 
-[Home](https://workflowy.com/s/home/wOcOzSsEXO49VGd5)
+[Home](https://workflowy.com/s/home/wOcOzSsEXO49VGd5) {:target="_blank"}
 |
 [Todo List](https://workflowy.com/s/todo-list/6nXKUP732fiuN7Zi)
 |
