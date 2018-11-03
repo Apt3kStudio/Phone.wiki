@@ -1,9 +1,9 @@
 Workflowy: 
 [Home](https://workflowy.com/s/home/wOcOzSsEXO49VGd5)
 |
-[Todo List](https://workflowy.com/#/be28cd710f46)
+[Todo List](https://workflowy.com/s/todo-list/6nXKUP732fiuN7Zi)
 |
-[Take Notes](https://workflowy.com/#/bd60ae898ec1) 
+[Take Notes](https://workflowy.com/s/take-notes/uTOtf8TFBAibcmRp) 
 
 ***
 Lucidchart:
