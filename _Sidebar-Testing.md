@@ -1,2 +1,2 @@
-[Home](https://workflowy.com/s/home/wOcOzSsEXO49VGd5)
+[Home](https://github.com/Apt3kStudio/Phone/wiki)
 * testing 2
