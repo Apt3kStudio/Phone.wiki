@@ -10,10 +10,6 @@ Lucidchart:
 [Home](https://www.lucidchart.com/invitations/accept/1330f817-63c1-4477-9603-4a37d6d833f4)
 |
 [Project Concept](https://www.lucidchart.com/documents/edit/a7150f89-7739-492a-bf5c-4aff231cf200/0)
-|
-[Flowchar 2]
-|
-[Flowchar 3]
 
 ***
 ### Project Main Goal
@@ -24,10 +20,17 @@ To develop the tools that would allow us to measure, locate and alert from extre
 * **Watch**: to alert user when they leave a phone behind or other important items at a extreme short distance (1 to 10 feet).
 * **Web**: service as the platform with the infrastructure to store, protect, and analyze data.
 
-### Technology
+### Technologies
 * Bluetooth
 * Internet
 * GPS
 * Wifi (maybe)
 
 
+### Programs
+* Microsoft Visual Studio 
+* Xamarin
+* Microsoft Azure
+
+### Langue 
+*C-sharp (C#)
