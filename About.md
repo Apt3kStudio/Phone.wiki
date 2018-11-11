@@ -20,9 +20,8 @@ To develop the tools that would allow us to measure, locate and alert from extre
 * **Watch**: to alert user when they leave a phone behind or other important items at a extreme short distance (1 to 10 feet).
 * **Web**: service as the platform with the infrastructure to store, protect, and analyze data.
 
-
-
-# Challenge - Create new android app using Xamarin on Visual Studio, on C-sharp (C#) coding language.
+### Challenge
+Create new android app using Xamarin on Visual Studio, on C-sharp (C#) coding language.
 
 ### Technologies
 * Bluetooth
@@ -34,6 +33,9 @@ To develop the tools that would allow us to measure, locate and alert from extre
 * Microsoft Visual Studio 
 * Xamarin
 * Microsoft Azure
+* GitHub
+* Workflowy
+* Lucidchart
 
 ### Langue 
 * C-sharp (C#)
