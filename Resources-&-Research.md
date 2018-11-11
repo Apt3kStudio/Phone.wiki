@@ -1,3 +1,7 @@
+### Important Topics 
+* [Understanding Mobile Apps](https://www.consumer.ftc.gov/articles/0018-understanding-mobile-apps)
+
+
 ### Sample Apps + Companion Mobile App
 [Sample App with mobile companion](https://developer.xamarin.com/samples/android/Android%20Wear/)
 
