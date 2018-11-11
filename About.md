@@ -24,18 +24,18 @@ To develop the tools that would allow us to measure, locate and alert from extre
 Create new android app using Xamarin on Visual Studio, on C-sharp (C#) coding language.
 
 ### Technologies
-* Bluetooth
-* Internet
-* GPS
-* Wifi (maybe)
+* Bluetooth - connect phone and watch
+* Internet - connect phone to web
+* GPS - locate phone and watch
+* Wifi (maybe) - connect phone to web
 
 ### Programs
-* Microsoft Visual Studio 
-* Xamarin
-* Microsoft Azure
-* GitHub
-* Workflowy
-* Lucidchart
+* Microsoft Visual Studio - develop mobile, watch and web apps
+* Xamarin - cross-platform implementations of the Common Language Infrastructure and Common Language Specifications
+* Microsoft Azure - beta test mobile apps using HockeyApp
+* GitHub - hosting service for version control using Git
+* Workflowy - organizational tool to take notes, make lists, collaborate, brainstorm and plan 
+* Lucidchart - charts and diagrams
 
 ### Langue 
 * C-sharp (C#)
