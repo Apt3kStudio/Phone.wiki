@@ -21,7 +21,7 @@ To develop the tools that would allow us to measure, locate and alert from extre
 * **Web**: service as the platform with the infrastructure to store, protect, and analyze data.
 
 ### Challenge
-Create new android app using Xamarin on Visual Studio, on C-sharp (C#) coding language.
+Create an android Mobile and Watch app using Xamarin on Visual Studio, on C-sharp (C#) coding language.
 
 ### Technologies
 * Bluetooth - connect phone and watch
