@@ -1,12 +1,11 @@
 ### Important Topics 
 * [Understanding Mobile Apps](https://www.consumer.ftc.gov/articles/0018-understanding-mobile-apps)
 
+* [Android Wear Sample App with mobile companion](https://developer.xamarin.com/samples/android/Android%20Wear/)
 
-### Sample Apps + Companion Mobile App
-[Sample App with mobile companion](https://developer.xamarin.com/samples/android/Android%20Wear/)
-
+ 
 ### Repo's code 
-[Android sample code ](https://github.com/xamarin/monodroid-samples)
+* [Android sample code ](https://github.com/xamarin/monodroid-samples)
 
 ### Relevant Apps samples
 We should dig into the code and use what's relevant to our development.
