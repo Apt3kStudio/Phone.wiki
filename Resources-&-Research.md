@@ -21,6 +21,8 @@
 ### Technologies
 * [Satellite navigation](https://www.explainthatstuff.com/howgpsworks.html): how does gps satellites work
 
+* [Beacon](https://altbeacon.github.io/android-beacon-library/distance-calculations.html): An Android library providing APIs to interact with Beacons.  How accurate are the estimates?
+At close proximity of about 1 meter, you can expect to see distance estimates between 0.5-2 meters. At further distances you will see more variation. At 20 meters or actual distance, the estimate provided by the library may vary from 10-40 meters. The variation is caused by noise on the signal measurement, along with signal reflections and obstructions.
 
 
 [Basic mockup](https://www.lucidchart.com/invitations/accept/a93fd17b-ad5c-4514-951e-4bce2ffea2a3)
