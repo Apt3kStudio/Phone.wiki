@@ -28,3 +28,5 @@ The example application is open source and available on GitHub. Developers can m
 
 ### Technologies
 * [Satellite navigation](https://www.explainthatstuff.com/howgpsworks.html) how does gps satellites work
+
+[Basic mockup](https://www.lucidchart.com/invitations/accept/a93fd17b-ad5c-4514-951e-4bce2ffea2a3)
