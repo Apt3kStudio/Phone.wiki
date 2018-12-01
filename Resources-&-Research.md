@@ -1,5 +1,7 @@
-### Important Topics 
+### Important Topics
 * [Understanding Mobile Apps](https://www.consumer.ftc.gov/articles/0018-understanding-mobile-apps)
+
+* [Wearable Runtime & Connectivity Architectures] By combining great engineering ideas, delightful design and fashion, they can provide extra data and value that were not available to people before. And companies understand this perfectly clear. Here’s what Google found out when they analysed phone and wearable usage.
 
 * [Android Wear Sample App with mobile companion](https://developer.xamarin.com/samples/android/Android%20Wear/)
 
@@ -9,20 +11,45 @@
 
 * [The Coin Watch - XY Oracle Network](https://youtu.be/uS8yZDbgMvU): Take a look inside XY Oracle network to see how they are bridging the gap between blockchain and the real world. This company is using Beacons to the next level. They integrate Bluetooth, GPS, and Internet capability communication to their Beacons. They soon will have their own network satellite.
 
+* [Bluetooth Distance Forum](https://forum.xda-developers.com/showthread.php?t=788477): Distance between two devices (with a high accuracy)
+
+* [Bluetooth Vs. Bluetooth Low Energy](https://www.link-labs.com/blog/bluetooth-vs-bluetooth-low-energy): What's The Difference?
+
+* [How to Configure your RadBeacon Dot with an Android Device](https://www.youtube.com/watch?v=wf8awbUG2M0)
+
+
+
+
+
 ### Apps samples
 * [Find My Phone](https://developer.xamarin.com/samples/monodroid/wear/FindMyPhoneSample/): We should dig into the code and use what's relevant to our development. Find My Phone is an app that let you find a phone and by sending an intent which the phone companion app will process to sound an alarm. 
 
- 
-### Relevant Repos / Codes
+
+### Relevant Repos/Codes/How To
 * [Android sample codes ](https://github.com/xamarin/monodroid-samples)
+
 * [Sample Codes for Indoor-Positioning](https://github.com/topics/indoor-positioning?o=desc&s=forks)
 
+* [Essentials.Xamarin.Essentials.Geolocation.Code](https://github.com/xamarin/Essentials/tree/master/Xamarin.Essentials/Geolocation)
+* [Sharing code overview](https://docs.microsoft.com/en-us/xamarin/cross-platform/app-fundamentals/code-sharing): This document compares the different methods of sharing code between cross-platform projects: .NET Standard, Shared Projects, and Portable Class Libraries, including the benefits and disadvantages of each.
+
+* [Xamarin Documentation](https://docs.microsoft.com/en-us/xamarin/): For Xamarin.Forms, Android, iOS, Mac and Cross-Platform
+
+* [Xamarin.Forms User Interface Views]9https://docs.microsoft.com/en-us/xamarin/xamarin-forms/user-interface/)
+
+* [Xamarin.Building_an_app_tutoria](https://www.youtube.com/watch?v=uGby6JBG2pY)
+
+* [Xamarin.Essentials](https://docs.microsoft.com/en-us/xamarin/essentials/index?context=xamarin/xamarin-forms): Provides developers with cross-platform APIs for their mobile applications.
 
 ### Technologies
 * [Satellite navigation](https://www.explainthatstuff.com/howgpsworks.html): how does gps satellites work
 
 * [Beacon Tech Bluetooth Distance Calculator](https://altbeacon.github.io/android-beacon-library/distance-calculations.html): An Android library providing APIs to interact with Beacons.  How accurate are the estimates?
 At close proximity of about 1 meter, you can expect to see distance estimates between 0.5-2 meters. At further distances you will see more variation. At 20 meters or actual distance, the estimate provided by the library may vary from 10-40 meters. The variation is caused by noise on the signal measurement, along with signal reflections and obstructions.
+
+* [Sonar](https://www.exploratorium.edu/theworld/sonar/sonar.html): How does sonar work and [Why is sonar and not radar used in water for tracking objects at greater depths?](https://www.quora.com/Why-is-sonar-and-not-radar-used-in-water-for-tracking-objects-at-greater-depths)  
+
+
 
 
 [Basic mockup](https://www.lucidchart.com/invitations/accept/a93fd17b-ad5c-4514-951e-4bce2ffea2a3)
