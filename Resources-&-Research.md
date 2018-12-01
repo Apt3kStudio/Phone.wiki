@@ -46,7 +46,8 @@
 * [Beacon Tech Bluetooth Distance Calculator](https://altbeacon.github.io/android-beacon-library/distance-calculations.html): An Android library providing APIs to interact with Beacons.  How accurate are the estimates?
 At close proximity of about 1 meter, you can expect to see distance estimates between 0.5-2 meters. At further distances you will see more variation. At 20 meters or actual distance, the estimate provided by the library may vary from 10-40 meters. The variation is caused by noise on the signal measurement, along with signal reflections and obstructions.
 
-* [Sonar](https://www.exploratorium.edu/theworld/sonar/sonar.html): How does sonar work and [Why is sonar and not radar used in water for tracking objects at greater depths?](https://www.quora.com/Why-is-sonar-and-not-radar-used-in-water-for-tracking-objects-at-greater-depths)  
+* [Sonar](https://www.exploratorium.edu/theworld/sonar/sonar.html): How does sonar work and [Why is sonar and not radar used in water for tracking objects at greater depths?](https://www.quora.com/Why-is-sonar-and-not-radar-used-in-water-for-tracking-objects-at-greater-depths): Sonar is simply making use of an echo. When an animal or machine makes a noise, it sends sound waves into the environment around it. Those waves bounce off nearby objects, and some of them reflect back to the object that made the noise.
+  
 
 
 
