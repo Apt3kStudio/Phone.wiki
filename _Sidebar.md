@@ -1,4 +1,4 @@
-### Quick Access
+### **Quick Access**
 
-### [About](https://github.com/Apt3kStudio/Phone/wiki)
-* testing 2
+### [Project Scope](https://github.com/Apt3kStudio/Phone/wiki/Project-Scope)
+
