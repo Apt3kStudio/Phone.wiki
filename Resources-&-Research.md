@@ -17,11 +17,12 @@
 
 * [How to Configure your RadBeacon Dot with an Android Device](https://www.youtube.com/watch?v=wf8awbUG2M0)
 
-
+***
 
 ### Apps samples
 * [Find My Phone](https://developer.xamarin.com/samples/monodroid/wear/FindMyPhoneSample/): We should dig into the code and use what's relevant to our development. Find My Phone is an app that let you find a phone and by sending an intent which the phone companion app will process to sound an alarm. 
 
+***
 
 ### Relevant Repos/Codes/How To
 * [Android sample codes ](https://github.com/xamarin/monodroid-samples)
@@ -40,6 +41,8 @@
 
 * [Xamarin Essentials](https://docs.microsoft.com/en-us/xamarin/essentials/index?context=xamarin/xamarin-forms): Provides developers with cross-platform APIs for their mobile applications.
 
+***
+
 ### Technologies
 * [Satellite navigation](https://www.explainthatstuff.com/howgpsworks.html): how does gps satellites work
 
@@ -48,6 +51,3 @@ At close proximity of about 1 meter, you can expect to see distance estimates be
 
 * [Sonar](https://www.exploratorium.edu/theworld/sonar/sonar.html): How does sonar work and [Why is sonar and not radar used in water for tracking objects at greater depths?](https://www.quora.com/Why-is-sonar-and-not-radar-used-in-water-for-tracking-objects-at-greater-depths): Sonar is simply making use of an echo. When an animal or machine makes a noise, it sends sound waves into the environment around it. Those waves bounce off nearby objects, and some of them reflect back to the object that made the noise.
   
-
-
-
