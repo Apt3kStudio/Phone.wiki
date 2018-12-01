@@ -19,8 +19,6 @@
 
 
 
-
-
 ### Apps samples
 * [Find My Phone](https://developer.xamarin.com/samples/monodroid/wear/FindMyPhoneSample/): We should dig into the code and use what's relevant to our development. Find My Phone is an app that let you find a phone and by sending an intent which the phone companion app will process to sound an alarm. 
 
@@ -31,15 +29,16 @@
 * [Sample Codes for Indoor-Positioning](https://github.com/topics/indoor-positioning?o=desc&s=forks)
 
 * [Essentials.Xamarin.Essentials.Geolocation.Code](https://github.com/xamarin/Essentials/tree/master/Xamarin.Essentials/Geolocation)
+
 * [Sharing code overview](https://docs.microsoft.com/en-us/xamarin/cross-platform/app-fundamentals/code-sharing): This document compares the different methods of sharing code between cross-platform projects: .NET Standard, Shared Projects, and Portable Class Libraries, including the benefits and disadvantages of each.
 
 * [Xamarin Documentation](https://docs.microsoft.com/en-us/xamarin/): For Xamarin.Forms, Android, iOS, Mac and Cross-Platform
 
-* [Xamarin.Forms User Interface Views]9https://docs.microsoft.com/en-us/xamarin/xamarin-forms/user-interface/)
+* [Xamarin.Forms User Interface Views](https://docs.microsoft.com/en-us/xamarin/xamarin-forms/user-interface/)
 
 * [Xamarin.Building_an_app_tutoria](https://www.youtube.com/watch?v=uGby6JBG2pY)
 
-* [Xamarin.Essentials](https://docs.microsoft.com/en-us/xamarin/essentials/index?context=xamarin/xamarin-forms): Provides developers with cross-platform APIs for their mobile applications.
+* [Xamarin Essentials](https://docs.microsoft.com/en-us/xamarin/essentials/index?context=xamarin/xamarin-forms): Provides developers with cross-platform APIs for their mobile applications.
 
 ### Technologies
 * [Satellite navigation](https://www.explainthatstuff.com/howgpsworks.html): how does gps satellites work
@@ -51,5 +50,3 @@ At close proximity of about 1 meter, you can expect to see distance estimates be
 
 
 
-
-[Basic mockup](https://www.lucidchart.com/invitations/accept/a93fd17b-ad5c-4514-951e-4bce2ffea2a3)
