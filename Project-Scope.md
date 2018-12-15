@@ -29,4 +29,5 @@ Create an android Mobile and Watch app using Xamarin on Visual Studio, on C-shar
 * PHP
 
 ### Software Architecture
-* Model–View–Controller (MVC)
+* [Model–View–Controller](https://en.wikipedia.org/wiki/Model%E2%80%93view%E2%80%93controller#/media/File:MVC-Process.svg) (MVC)
+
