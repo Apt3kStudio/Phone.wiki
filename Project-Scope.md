@@ -23,5 +23,10 @@ Create an android Mobile and Watch app using Xamarin on Visual Studio, on C-shar
 * Workflowy - organizational tool to take notes, make lists, collaborate, brainstorm and plan 
 * Lucidchart - charts and diagrams
 
-### Langue 
+### Programming Languages
 * C-sharp (C#)
+* Java
+* PHP
+
+### Software Architecture
+* Model–View–Controller (MVC)
