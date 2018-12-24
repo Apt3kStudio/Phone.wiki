@@ -43,10 +43,11 @@
 
 * [Xamarin Essentials](https://docs.microsoft.com/en-us/xamarin/essentials/index?context=xamarin/xamarin-forms): Provides developers with cross-platform APIs for their mobile applications.
 
-* [Creating the watch faces for Android Wear](https://www.codeproject.com/Articles/1031696/Creating-the-watch-faces-for-Android-Wear)
+* [Creating the watch faces for Android Wear](https://www.codeproject.com/Articles/1031696/Creating-the-watch-faces-for-Android-Wear)This article covers how to create new faces for your Android Wear and explains the how-to procedure with a few personal experience notes.
 
-* [Android Wear Watch Face Development](https://www.codeproject.com/Articles/1039031/Android-Wear-Watch-Face-Development)
+* [Android Wear Watch Face Development](https://www.codeproject.com/Articles/1039031/Android-Wear-Watch-Face-Development)It's all about Android Wear Watch Face development. You will be learning how to develop a custom watch face service.
 
+* [A Journey to the World of Android Wearable](https://www.codeproject.com/Articles/1040526/A-Journey-to-the-World-of-Android-Wearable) A brief explanation of application development for Android Wear, helpful for every beginner and intermediate android developer.
 
 ***
 
