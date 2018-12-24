@@ -19,7 +19,7 @@
 
 * [How to Configure your RadBeacon Dot with an Android Device](https://www.youtube.com/watch?v=wf8awbUG2M0)
 
-[Create and Run Your First Smart Watch App in 5 Minutes](https://www.codeproject.com/Tips/1031625/Create-and-Run-Your-First-Smart-Watch-App-in-Min)
+* [Create and Run Your First Smart Watch App in 5 Minutes](https://www.codeproject.com/Tips/1031625/Create-and-Run-Your-First-Smart-Watch-App-in-Min)
 
 ***
 
