@@ -1,6 +1,8 @@
 ### Important Topics
 * [Understanding Mobile Apps](https://www.consumer.ftc.gov/articles/0018-understanding-mobile-apps)
 
+* [The ABC of Android Wear applications](https://www.codeproject.com/Articles/1031743/The-ABC-of-Android-Wear-applications)
+
 * [Wearable Runtime & Connectivity Architectures] By combining great engineering ideas, delightful design and fashion, they can provide extra data and value that were not available to people before. And companies understand this perfectly clear. Here’s what Google found out when they analysed phone and wearable usage.
 
 * [Android Wear Sample App with mobile companion](https://developer.xamarin.com/samples/android/Android%20Wear/)
@@ -40,6 +42,11 @@
 * [Xamarin.Building_an_app_tutoria](https://www.youtube.com/watch?v=uGby6JBG2pY)
 
 * [Xamarin Essentials](https://docs.microsoft.com/en-us/xamarin/essentials/index?context=xamarin/xamarin-forms): Provides developers with cross-platform APIs for their mobile applications.
+
+* [Creating the watch faces for Android Wear](https://www.codeproject.com/Articles/1031696/Creating-the-watch-faces-for-Android-Wear)
+
+* [Android Wear Watch Face Development](https://www.codeproject.com/Articles/1039031/Android-Wear-Watch-Face-Development)
+
 
 ***
 
