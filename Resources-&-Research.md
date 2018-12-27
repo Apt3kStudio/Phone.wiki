@@ -3,6 +3,8 @@
 
 * [The ABC of Android Wear applications](https://www.codeproject.com/Articles/1031743/The-ABC-of-Android-Wear-applications)
 
+* [Android Wear Developer Tutorial (Part 1) – Introduction and Overview](https://www.intertech.com/Blog/android-wear-developer-tutorial-part-1-introduction-and-overview/)
+
 * [Wearable Runtime & Connectivity Architectures](https://labs.eleks.com/2014/11/wearable-runtime-connectivity-architectures.html) By combining great engineering ideas, delightful design and fashion, they can provide extra data and value that were not available to people before. And companies understand this perfectly clear. Here’s what Google found out when they analysed phone and wearable usage.
 
 * [Android Wear Sample App with mobile companion](https://developer.xamarin.com/samples/android/Android%20Wear/)
