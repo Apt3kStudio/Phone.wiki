@@ -21,10 +21,8 @@ internet. The phone will then use this command to initiate a predefined event.
 **v2.0** : `Add 3 Vibration Levels`
 
 
-> Level 1 - Soft Vibration
-|
+> 1. Level 1 - Soft Vibration
 > 2. Level 2 - Medium Vibration
-|
 > 3. Level 3 - Strong Vibration
 
 ***
@@ -39,13 +37,14 @@ internet. The phone will then use this command to initiate a predefined event.
 
 **Phase 3**: Web API implementation
 
+
 ### Development requirement
 
 **1. Android Project**
 
 > a. Configured android project’s required permissions: Phase 1
 
-**Xamarin shared project**
+**2. Xamarin shared project**
 
 > b. Create listeners to handle the Watch request: Phase 2
 
@@ -54,7 +53,7 @@ internet. The phone will then use this command to initiate a predefined event.
 
 > d. Create an event View Model Phase 1
 
-**Testing**
+**3. Testing**
 
 > e. On the Alert page create a button to test Vibrate feature: **Phase 1**
 
@@ -66,7 +65,7 @@ internet. The phone will then use this command to initiate a predefined event.
 
 **vibrate feature: Phase 1**
 
-**Web API**
+**1. Web API**
 
 > h. Create an event table on the Web API project: Phase 3
 
