@@ -1,3 +1,6 @@
+***
+[Release V1.0]()
+
 # Project Summary
 
 **Vision**
@@ -60,3 +63,6 @@ Develop all 8 features for Phone, Wear and Web App
 **Phase 2:**
 Implement different options of notifications for required features for Phone, Wear and Web App
 - Vibration, Sound, Flash
+
+
+
