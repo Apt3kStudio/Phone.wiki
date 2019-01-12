@@ -20,7 +20,7 @@ short distance (1 to 10 feet)
 data
 
 **Application Features**
-1. Vibration
+1. [Vibration]()
 2. Sound
 3. Flashlight / Screen-light
 4. Email
