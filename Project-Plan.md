@@ -3,11 +3,9 @@
 
 # Project Summary
 
-**Vision**
-> Never leave your phone behind
+**Vision**: Never leave your phone behind
 
-**Missing**
-To develop the tools that would allow us to measure, locate and alert from extreme close
+**Missing**: To develop the tools that would allow us to measure, locate and alert from extreme close
 distance while having the infrastructure to store, protect, and analyze data using Phone, Watch
 and Web Application.
 
@@ -29,19 +27,15 @@ data
 7. Fully Charged (alerts when device battery is fully charged)
 8. Last Connected (shows the time, date and location)
 
-### Project Phases
+# Project Phases
 
-**Phase 1:**
-
-Develop the first 4 features of the application
+**Phase 1:** Develop the first 4 features of the application
 - Vibration, Sound, Flashlight, Email
 
-**Phase 2:**
-Develop the last 4 features of the application
+**Phase 2:** Develop the last 4 features of the application
 - SMS, Locate device, Fully Charged, Last Connected
 
-**Phase 3:**
-- Implement the different options of notifications for required features
+**Phase 3:** Implement the different options of notifications for required features
 
 **Phase 4:**
 Retest all 8 features and make sure they work collectively
@@ -54,7 +48,7 @@ Design the applications
 - Application has smooth novation system and it is user friendly
 - Branded
 
-### Android Features Phases
+# Android Features Phases
 
 **Phase 1:**
 Develop all 8 features for Phone, Wear and Web App
