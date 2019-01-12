@@ -21,7 +21,7 @@ internet. The phone will then use this command to initiate a predefined event.
 **v2.0** : `Add 3 Vibration Levels`
 
 
-> 1. Level 1 would be Low Vibration
+> ** 1.** Level 1 would be Low Vibration
 > 2. Level 2 would be Medium
 > 3. Level 3 would be heigh
 ***
