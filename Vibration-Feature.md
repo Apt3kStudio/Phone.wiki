@@ -25,3 +25,5 @@ internet. The phone will then use this command to initiate a predefined event.
 > 2. Level 2 would be Medium
 > 3. Level 3 would be heigh
 ***
+
+Features Specification
