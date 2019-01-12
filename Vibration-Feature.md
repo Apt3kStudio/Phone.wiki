@@ -27,12 +27,20 @@ internet. The phone will then use this command to initiate a predefined event.
 ***
 
 # Features Specification
+
 ### Development and implementation Phases
+
 **Phase 1**: Phone implementation.
+
 **Phase 2**: Watch to Phone implementation
+
+
 **Phase 3**: Web API implementation
+
 **Development requirement**
+
 **1. Android Project**
+
 a. Configured android project’s required permissions: Phase 1
 
 **Xamarin shared project**
@@ -40,19 +48,25 @@ a. Configured android project’s required permissions: Phase 1
 b. Create listeners to handle the Watch request: phase 2
 
 c. Create an event model: phase 1
+
 d. Create an event View Model phase 1
 
 **Testing**
 
 e. On the Alert page create a button to test Vibrate feature: **phase 1**
+
 f. Add a click event to the button and defined the connection to the Event View Model:
 
 **phase 1**
+
 g. The Event View Model should contain a function that calls the Xamarin essentials API’s
 
 **vibrate feature: phase 1**
+
 **Web API**
 
 h. Create an event table on the Web API project: phase 3
+
 i. Create an event controller: phase 3
+
 j. Create a getDefaultEvents : phase 3
