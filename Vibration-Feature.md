@@ -42,22 +42,22 @@ internet. The phone will then use this command to initiate a predefined event.
 
 **1. Android Project**
 
-> a. Configured android project’s required permissions: Phase 1
+> a. Configured android project’s required permissions: **Phase 1**
 
 **2. Xamarin shared project**
 
-> b. Create listeners to handle the Watch request: Phase 2
+> b. Create listeners to handle the Watch request: **Phase 2**
 
-> c. Create an event model: Phase 1 
+> c. Create an event model: **Phase 1**
 >[Issue 46](https://github.com/Apt3kStudio/Phone/issues/46), [Issue 47](https://github.com/Apt3kStudio/Phone/issues/47)
 
-> d. Create an event View Model Phase 1
+> d. Create an event View Model **Phase 1**
 
 **3. Testing**
 
 > e. On the Alert page create a button to test Vibrate feature: **Phase 1**
 
-> f. Add a click event to the button and defined the connection to the Event View Model: Phase 1
+> f. Add a click event to the button and defined the connection to the Event View Model: **Phase 1**
 
 > g. The Event View Model should contain a function that calls the Xamarin essentials API’s vibrate feature: **Phase 1**
 
