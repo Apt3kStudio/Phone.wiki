@@ -4,7 +4,7 @@
 ## Release 1.0 
 ## Phone
 ### Features
-Vib :heavy_check_mark: 
+[Vib]() :heavy_check_mark: 
 Sound :heavy_check_mark: 
 FlashLight :heavy_check_mark: 
 Email :heavy_check_mark:
