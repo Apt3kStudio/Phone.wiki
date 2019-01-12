@@ -66,7 +66,7 @@ XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX
 
 > g. The Event View Model should contain a function that calls the Xamarin essentials API’s vibrate feature: **Phase 1**
 
-**1. Web API**
+**4. Web API**
 
 > h. Create an event table on the Web API project: **Phase 3**
 
