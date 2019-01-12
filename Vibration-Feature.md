@@ -51,7 +51,7 @@ internet. The phone will then use this command to initiate a predefined event.
 > c. Create an event model: **Phase 1**
 >[Issue 46](https://github.com/Apt3kStudio/Phone/issues/46), [Issue 47](https://github.com/Apt3kStudio/Phone/issues/47)
 
-> d. Create an event View Model **Phase 1**
+> d. Create an event View Model: **Phase 1**
 
 **3. Testing**
 
