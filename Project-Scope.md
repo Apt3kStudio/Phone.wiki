@@ -12,6 +12,7 @@ Create an android Mobile and Watch app using Xamarin on Visual Studio, on C-shar
 ### Technologies
 * Bluetooth - connect phone and watch
 * Internet - connect phone to web
+* NFC - connect phone and watch on extreme distance
 * GPS - locate phone and watch
 * Wifi (maybe) - connect phone to web
 
