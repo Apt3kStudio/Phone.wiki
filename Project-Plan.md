@@ -48,7 +48,7 @@ Design the applications
 - Application has smooth novation system and it is user friendly
 - Branded
 
-# Android Features Phases
+# Features Phases
 
 **Phase 1:**
 Develop all 8 features for Phone, Wear and Web App
