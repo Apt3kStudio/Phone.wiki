@@ -5,7 +5,7 @@ _The vibrate event should be handle using Xamarin essentials library._
 
 [essentials/vibrate]:(https://docs.microsoft.com/en-us/xamarin/essentials/vibrate?context=xamarin%2Fxamarinforms&tabs=android)
 
-**The watch to phone vibrates event is divided into 2 different approaches.**
+**The watch to phone vibrates event is divided into 3 different approaches**
 1. Over the Internet
 2. Over Bluetooth
 2. NFC
@@ -21,23 +21,25 @@ internet. The phone will then use this command to initiate a predefined event.
 **v2.0** : `Add 3 Vibration Levels`
 
 
-> ** 1.** Level 1 would be Low Vibration
-> 2. Level 2 would be Medium
-> 3. Level 3 would be heigh
+>  Level 1 - Soft Vibration
+|
+> 2. Level 2 - Medium Vibration
+|
+> 3. Level 3 - Strong Vibration
+
 ***
 
 # Features Specification
 
-### Development and implementation Phases
+### Development & Implementation Phases
 
 **Phase 1**: Phone implementation.
 
 **Phase 2**: Watch to Phone implementation
 
-
 **Phase 3**: Web API implementation
 
-**Development requirement**
+### Development requirement
 
 **1. Android Project**
 
@@ -45,29 +47,29 @@ internet. The phone will then use this command to initiate a predefined event.
 
 **Xamarin shared project**
 
-> b. Create listeners to handle the Watch request: phase 2
+> b. Create listeners to handle the Watch request: Phase 2
 
-> c. Create an event model: phase 1 
+> c. Create an event model: Phase 1 
 >[Issue 46](https://github.com/Apt3kStudio/Phone/issues/46), [Issue 47](https://github.com/Apt3kStudio/Phone/issues/47)
 
-> d. Create an event View Model phase 1
+> d. Create an event View Model Phase 1
 
 **Testing**
 
-> e. On the Alert page create a button to test Vibrate feature: **phase 1**
+> e. On the Alert page create a button to test Vibrate feature: **Phase 1**
 
 > f. Add a click event to the button and defined the connection to the Event View Model:
 
-**phase 1**
+**Phase 1**
 
 > g. The Event View Model should contain a function that calls the Xamarin essentials API’s
 
-**vibrate feature: phase 1**
+**vibrate feature: Phase 1**
 
 **Web API**
 
-> h. Create an event table on the Web API project: phase 3
+> h. Create an event table on the Web API project: Phase 3
 
-> i. Create an event controller: phase 3
+> i. Create an event controller: Phase 3
 
-> j. Create a getDefaultEvents : phase 3
+> j. Create a getDefaultEvents : Phase 3
