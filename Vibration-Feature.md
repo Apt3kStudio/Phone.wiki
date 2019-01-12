@@ -48,7 +48,7 @@ internet. The phone will then use this command to initiate a predefined event.
 > b. Create listeners to handle the Watch request: phase 2
 
 > c. Create an event model: phase 1 
->[Issue 46](https://github.com/Apt3kStudio/Phone/issues/46)
+>[Issue 46](https://github.com/Apt3kStudio/Phone/issues/46), [Issue 47](https://github.com/Apt3kStudio/Phone/issues/47)
 
 > d. Create an event View Model phase 1
 
