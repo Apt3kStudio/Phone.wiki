@@ -1,7 +1,7 @@
 # Feature Document
 One of the features of our application is to make the phone vibrate in order to find its location.
 
-_The vibrate event should be handle using Xamarin essentials library._
+[_The vibrate event should be handle using Xamarin essentials library._](https://docs.microsoft.com/en-us/xamarin/essentials/vibrate?context=xamarin%2Fxamarin-forms&tabs=android)
 
 [essentials/vibrate]:(https://docs.microsoft.com/en-us/xamarin/essentials/vibrate?context=xamarin%2Fxamarinforms&tabs=android)
 
