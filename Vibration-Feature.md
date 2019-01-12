@@ -5,14 +5,18 @@ _The vibrate event should be handle using Xamarin essentials library._
 
 [essentials/vibrate]:(https://docs.microsoft.com/en-us/xamarin/essentials/vibrate?context=xamarin%2Fxamarinforms&tabs=android)
 
-**The watch to phone vibrates event is divided into 3 different approaches**
-1. Over the Internet
-2. Over Bluetooth
-2. NFC
+**The watch to phone vibrates event is divided into 3 different approaches**:
 
-**Over the Internet**
-The wearable application will initiate the vibrate event by sending a command to the phone via the
+1. **Via the Internet** - The wearable application will initiate the vibrate event by sending a command to the phone via the
 internet. The phone will then use this command to initiate a predefined event.
+
+2. **Via Bluetooth** - XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX
+XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX
+
+3. **Via NFC** - XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX
+XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX
+
+
 
 **Versions**
 
@@ -24,6 +28,7 @@ internet. The phone will then use this command to initiate a predefined event.
 > 1. Level 1 - Soft Vibration
 > 2. Level 2 - Medium Vibration
 > 3. Level 3 - Strong Vibration
+
 
 ***
 
@@ -67,4 +72,4 @@ internet. The phone will then use this command to initiate a predefined event.
 
 > i. Create an event controller: **Phase 3**
 
-> j. Create a getDefaultEvents : **Phase 3**
+> j. Create a getDefaultEvents: **Phase 3**
