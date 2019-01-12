@@ -57,18 +57,14 @@ internet. The phone will then use this command to initiate a predefined event.
 
 > e. On the Alert page create a button to test Vibrate feature: **Phase 1**
 
-> f. Add a click event to the button and defined the connection to the Event View Model:
+> f. Add a click event to the button and defined the connection to the Event View Model: Phase 1
 
-**Phase 1**
-
-> g. The Event View Model should contain a function that calls the Xamarin essentials API’s
-
-**vibrate feature: Phase 1**
+> g. The Event View Model should contain a function that calls the Xamarin essentials API’s vibrate feature: **Phase 1**
 
 **1. Web API**
 
-> h. Create an event table on the Web API project: Phase 3
+> h. Create an event table on the Web API project: **Phase 3**
 
-> i. Create an event controller: Phase 3
+> i. Create an event controller: **Phase 3**
 
-> j. Create a getDefaultEvents : Phase 3
+> j. Create a getDefaultEvents : **Phase 3**
