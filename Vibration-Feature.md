@@ -1,6 +1,7 @@
-Feature Document
+## Feature Document
 One of the features of our application is to make the phone vibrate in order to find its location.
-The vibrate event should be handle using Xamarin essentials library.
+
+_The vibrate event should be handle using Xamarin essentials library._
 
 [essentials/vibrate]:(https://docs.microsoft.com/en-us/xamarin/essentials/vibrate?context=xamarin%2Fxamarinforms&tabs=android)
 
@@ -13,9 +14,13 @@ The vibrate event should be handle using Xamarin essentials library.
 The wearable application will initiate the vibrate event by sending a command to the phone via the
 internet. The phone will then use this command to initiate a predefined event.
 
-Versions
-v1.0 : Make the phone Vibrate
-v2.0 : Add 3 Vibration Levels
+**Versions**
+
+**v1.0** : `Make the phone Vibrate`
+
+**v2.0** : `Add 3 Vibration Levels`
+
+
 > 1. Level 1 would be Low Vibration
 > 2. Level 2 would be Medium
 > 3. Level 3 would be heigh
