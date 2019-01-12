@@ -1,5 +1,5 @@
 ***
-[Release V1.0]()
+[Release V1.0](https://github.com/Apt3kStudio/Phone/wiki/Release-v1.0)
 
 # Project Summary
 
