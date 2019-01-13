@@ -1,11 +1,11 @@
 # Feature Document
-The purpose of this feature is for the phone to make a sound when the phone and watch goes out of the assigned range, in order to locate the phone.
+The purpose of this feature is for the phone to make a Sound when the phone and watch goes out of the assigned range, in order to locate the phone.
 
 [essentials/vibrate]:(https://docs.microsoft.com/en-us/xamarin/essentials/vibrate?context=xamarin%2Fxamarinforms&tabs=android)
 
 **The watch to phone sound event is divided into 3 different approaches**:
 
-1. **Via the Internet** - The wearable application will initiate the sound event by sending a command to the phone via the
+1. **Via the Internet** - The wearable application will initiate the Sound event by sending a command to the phone via the
 internet. The phone will then use this command to initiate a predefined event.
 
 2. **Via Bluetooth** -XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX
