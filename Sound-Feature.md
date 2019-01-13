@@ -8,9 +8,9 @@ The purpose of this feature is for the phone to make a sound when the phone and 
 1. **Via the Internet** - The wearable application will initiate the sound event by sending a command to the phone via the
 internet. The phone will then use this command to initiate a predefined event.
 
-2. **Via Bluetooth** -XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX
+2. **Via Bluetooth** -XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX
 
-3. **Via NFC** -XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX
+3. **Via NFC** -XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX
 
 
 ### Versions
