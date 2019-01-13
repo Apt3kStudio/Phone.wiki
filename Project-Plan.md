@@ -1,7 +1,7 @@
 ***
 [Release V1.0](https://github.com/Apt3kStudio/Phone/wiki/Release-v1.0)
 
-# Project Summary
+# Project Scope
 
 **Vision**: Never leave your phone behind
 
@@ -57,6 +57,34 @@ Develop all 8 features for Phone, Wear and Web App
 **Phase 2:**
 Implement different options of notifications for required features for Phone, Wear and Web App
 - Vibration, Sound, Flash
+
+
+# Challenge
+Create an android Mobile and Watch app using Xamarin on Visual Studio, on C-sharp (C#) coding language.
+
+# Technologies
+* Bluetooth - connect phone and watch
+* Internet - connect phone to web
+* NFC - connect phone and watch at extreme close distance
+* GPS - locate phone and watch
+* Wifi (maybe) - connect phone to web
+
+# Programs
+* Microsoft Visual Studio - develop mobile, watch and web apps
+* Xamarin - cross-platform implementations of the Common Language Infrastructure and Common Language Specifications
+* Microsoft Azure - beta test mobile apps using HockeyApp
+* GitHub - hosting service for version control using Git
+* Workflowy - organizational tool to take notes, make lists, collaborate, brainstorm and plan 
+* Lucidchart - charts and diagrams
+
+# Programming Languages
+* C-sharp (C#)
+* Java
+* PHP
+
+# Software Architecture
+* [Model–View–Controller](https://en.wikipedia.org/wiki/Model%E2%80%93view%E2%80%93controller#/media/File:MVC-Process.svg) (MVC)
+
 
 
 
