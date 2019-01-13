@@ -1,4 +1,4 @@
-# Feature Document
+## Feature Document
 The purpose of this feature is for the phone to Vibrate when the phone and watch goes out of the assigned range, in order to locate the phone.
 
 [_The vibrate event should be handle using Xamarin essentials library._](https://docs.microsoft.com/en-us/xamarin/essentials/vibrate?context=xamarin%2Fxamarin-forms&tabs=android)
