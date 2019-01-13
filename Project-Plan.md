@@ -20,7 +20,7 @@ data
 **Application Features**
 1. [Vibration](https://github.com/Apt3kStudio/Phone/wiki/Vibration-Feature)
 2. [Sound](https://github.com/Apt3kStudio/Phone/wiki/Sound-Feature)
-3. Flashlight / Screen-light
+3. [Flash](https://github.com/Apt3kStudio/Phone/wiki/Flash-Feature)
 4. Email
 5. SMS
 6. Locate device (via Google Map, vibration, sound or flashing)
