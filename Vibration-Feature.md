@@ -10,9 +10,9 @@ The purpose of this feature is for the phone to Vibrate when the phone and watch
 1. **Via the Internet** - The wearable application will initiate the vibrate event by sending a command to the phone via the
 internet. The phone will then use this command to initiate a predefined event.
 
-2. **Via Bluetooth** -XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX
+2. **Via Bluetooth** -XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX
 
-3. **Via NFC** -XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX
+3. **Via NFC** -XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX
 
 
 ### Versions
