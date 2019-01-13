@@ -1,7 +1,5 @@
 # Feature Document
-The purpose of this feature is to make a sound when the phone and watch goes out of the assigned range.
-
-[_The vibrate event should be handle using Xamarin essentials library._](https://docs.microsoft.com/en-us/xamarin/essentials/vibrate?context=xamarin%2Fxamarin-forms&tabs=android)
+The purpose of this feature is for the phone to make a sound when the phone and watch goes out of the assigned range, in order to locate the phone.
 
 [essentials/vibrate]:(https://docs.microsoft.com/en-us/xamarin/essentials/vibrate?context=xamarin%2Fxamarinforms&tabs=android)
 
@@ -11,11 +9,8 @@ The purpose of this feature is to make a sound when the phone and watch goes out
 internet. The phone will then use this command to initiate a predefined event.
 
 2. **Via Bluetooth** -XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX
-XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX
 
 3. **Via NFC** -XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX
-XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX
-
 
 
 ### Versions
@@ -30,3 +25,5 @@ XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX
 
 
 ***
+
+# Features Specification
