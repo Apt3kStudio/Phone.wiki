@@ -19,8 +19,9 @@ internet. The phone will then use this command to initiate a predefined event.
 **v2.0** : `Add 3 Flash Levels`
 
 
-> 1. Level 1 - Produce a lite Flash (this can be a black & white contraction  light flashing) 
-> 3. Level 3 - Make a super-loud Sound (this can be the Sound of a truck's horn)
+> 1. Level 1 - Produce a lite Flash (this can be a lite black & white contraction) 
+> 2. Level 2 - Produce a bright flash of light (this can be the )
+> 3. Level 3 - Produce a super-bright flash of light (this can be the )
 
 
 ***
