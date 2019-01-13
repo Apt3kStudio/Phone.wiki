@@ -9,7 +9,7 @@
 
 [Sound](https://github.com/Apt3kStudio/Phone/wiki/Sound-Feature) :heavy_check_mark: v1.0 
 
-Flash :heavy_check_mark: v1.0
+[Flash](https://github.com/Apt3kStudio/Phone/wiki/Flash-Feature) :heavy_check_mark: v1.0
  
 Email :heavy_check_mark: v1.0
 
