@@ -7,7 +7,7 @@
 
 [Vib](https://github.com/Apt3kStudio/Phone/wiki/Vibration-Feature) :heavy_check_mark: v1.0
 
-[Sound[(https://github.com/Apt3kStudio/Phone/wiki/Sound-Feature) ✔️ : 
+[Sound](https://github.com/Apt3kStudio/Phone/wiki/Sound-Feature) ✔️ : 
 
 FlashLight :heavy_check_mark:
  
