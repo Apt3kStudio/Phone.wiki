@@ -5,13 +5,13 @@
 ## Phone
 ### Features
 
-[Vib](https://github.com/Apt3kStudio/Phone/wiki/Vibration-Feature) :heavy_check_mark: v1.0
+[Vibration](https://github.com/Apt3kStudio/Phone/wiki/Vibration-Feature) :heavy_check_mark: v1.0
 
-[Sound](https://github.com/Apt3kStudio/Phone/wiki/Sound-Feature) ✔️ : 
+[Sound](https://github.com/Apt3kStudio/Phone/wiki/Sound-Feature) :heavy_check_mark: v1.0 
 
-FlashLight :heavy_check_mark:
+Flash :heavy_check_mark: v1.0
  
-Email :heavy_check_mark:
+Email :heavy_check_mark: v1.0
 
 SMS :x:
 
