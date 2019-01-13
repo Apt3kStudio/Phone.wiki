@@ -19,7 +19,7 @@ data
 
 **Application Features**
 1. [Vibration](https://github.com/Apt3kStudio/Phone/wiki/Vibration-Feature)
-2. Sound
+2. [Sound](https://github.com/Apt3kStudio/Phone/wiki/Sound-Feature)
 3. Flashlight / Screen-light
 4. Email
 5. SMS
