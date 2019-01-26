@@ -5,14 +5,14 @@ The purpose of this feature is for the phone to Vibrate when the phone and watch
 
 [essentials/vibrate]:(https://docs.microsoft.com/en-us/xamarin/essentials/vibrate?context=xamarin%2Fxamarinforms&tabs=android)
 
-**The watch to phone vibrates event is divided into 3 different approaches**:
+**The watch to phone vibration event is divided into 3 different approaches**:
 
-1. **Via the Internet** - The wearable application will initiate the vibrate event by sending a command to the phone via the
+1. **Via the Internet** - The web application will initiate the vibration event by sending a command to the phone via the
 internet. The phone will then use this command to initiate a predefined event.
 
-2. **Via Bluetooth** -XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX
+2. **Via Bluetooth** - The watch application will initiate the vibration event by sending a command to the phone via Bluetooth. The phone will then use this command to initiate a predefined event.
 
-3. **Via NFC** -XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX
+3. **Via NFC** - The watch application will initiate the vibration event by sending a command to the phone via Bluetooth. The phone will then use this command to initiate a predefined event.
 
 
 ### Versions
