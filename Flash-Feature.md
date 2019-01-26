@@ -22,10 +22,6 @@ internet. The phone will then use this command to initiate a predefined event.
 > 2. Option 2 - Police Light & Siren phaser (this is a blue & red light contraction on the phone screen, where the screen light turns ON at 280 millisecond and OFF at 230 millisecond together with the phone flashlight while making the police siren phaser sound) 
 > 3. Option 3 -  (this can be the )
 
-> 1. Option 1 - Produce a lite Flash of light (this can be a black & white contraction/ on and off screen light ) 
-> 2. Option 2 - Produce a mid-bright Flash of light (this can be the )
-> 3. Option 3 - Produce a super-bright Flash of light (this can be the )
-
 
 ***
 
