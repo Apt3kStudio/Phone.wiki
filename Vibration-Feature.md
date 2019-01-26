@@ -12,7 +12,7 @@ internet. The phone will then use this command to initiate a predefined event.
 
 2. **Via Bluetooth** - The watch application will initiate the vibration event by sending a command to the phone via Bluetooth. The phone will then use this command to initiate a predefined event.
 
-3. **Via NFC** - The watch application will initiate the vibration event by sending a command to the phone via Bluetooth. The phone will then use this command to initiate a predefined event.
+3. **Via NFC** - The watch application will initiate the vibration event by sending a command to the phone via NFC. The phone will then use this command to initiate a predefined event.
 
 
 ### Versions
