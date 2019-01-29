@@ -5,7 +5,7 @@ The purpose of this feature is for the phone to produce a Flash when the phone a
 
 **The watch to phone Flash event is divided into 3 different approaches**:
 
-1. **Via the Internet** - The web application will initiate the Flash event by sending a command to the phone via the
+1. **Via the Internet** - The watch application will initiate the Flash event by sending a command to the phone via the
 internet. The phone will then use this command to initiate a predefined event.
 
 2. **Via Bluetooth** - The watch application will initiate the Flash event by sending a command to the phone via Bluetooth. The phone will then use this command to initiate a predefined event.
