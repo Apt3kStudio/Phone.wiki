@@ -5,12 +5,12 @@ The purpose of this feature is for the phone to make a Sound when the phone and 
 
 **The watch to phone sound event is divided into 3 different approaches**:
 
-1. **Via the Internet** - The wearable application will initiate the Sound event by sending a command to the phone via the
+1. **Via the Internet** - The watch application will initiate the Sound event by sending a command to the phone via the
 internet. The phone will then use this command to initiate a predefined event.
 
-2. **Via Bluetooth** -XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX
+2. **Via Bluetooth** - The watch application will initiate the sound event by sending a command to the phone via Bluetooth. The phone will then use this command to initiate a predefined event.
 
-3. **Via NFC** -XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX
+3. **Via NFC** - The watch application will initiate the sound event by sending a command to the phone via NFC. The phone will then use this command to initiate a predefined event.
 
 
 ### Versions
