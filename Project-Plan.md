@@ -45,7 +45,7 @@ flashlight for watches that have one) at the same time
 
 **Phase 5:**
 Design the applications
-- Application has smooth novation system and it is user friendly
+- Application has smooth navigation system and it is user friendly
 - Branded
 
 # Features Phases
