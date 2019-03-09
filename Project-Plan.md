@@ -24,7 +24,7 @@ data
 4. Email
 5. SMS
 6. Locate device (via Google Map, vibration, sound or flashing)
-7. Fully Charged (alerts when device battery is fully charged)
+7. Fully Charged (alerts when device battery is fully charged via a strong vibration combined with sound and flash)
 8. Last Connected (shows the time, date and location)
 
 # Project Phases
