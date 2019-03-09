@@ -1,7 +1,5 @@
-Prevent Screen Lock
+* Rate
 
-Rate
+* Share
 
-Share
-
-About
+* About
