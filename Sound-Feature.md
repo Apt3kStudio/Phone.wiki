@@ -20,7 +20,7 @@ internet. The phone will then use this command to initiate a predefined event.
 
 
 > 1. Level 1 - Make a soft Sound (this can be a bird whisper) 
-> 2. Level 2 - Make a medium-loud Sound  
+> 2. Level 2 - Make a medium-loud Sound (this can be the sound of motorcycle horn)
 > 3. Level 3 - Make a super-loud Sound (this can be the Sound of a truck's horn)
 
 
