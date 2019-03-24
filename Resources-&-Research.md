@@ -53,6 +53,8 @@
 
 * [A Journey to the World of Android Wearable](https://www.codeproject.com/Articles/1040526/A-Journey-to-the-World-of-Android-Wearable) A brief explanation of application development for Android Wear, helpful for every beginner and intermediate android developer.
 
+* [Is it possible to calculate the Time of Flight between two Bluetooth devices?](https://electronics.stackexchange.com/questions/310368/is-it-possible-to-calculate-the-time-of-flight-between-two-bluetooth-devices/310370#310370)
+
 ***
 
 ### Technologies
