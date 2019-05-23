@@ -69,11 +69,12 @@ Create an android Mobile and Watch app using Xamarin on Visual Studio, on C-shar
 * GPS - locate phone and watch
 * Wifi (maybe) - connect phone to web
 
-# Programs
+# Programs & Tools
 * Microsoft Visual Studio - develop mobile, watch and web apps
 * Xamarin - cross-platform implementations of the Common Language Infrastructure and Common Language Specifications
 * Microsoft Azure - beta test mobile apps using HockeyApp
 * GitHub - hosting service for version control using Git
+* Firebase - a Google mobile and web application development platform 
 * Workflowy - organizational tool to take notes, make lists, collaborate, brainstorm and plan 
 * Lucidchart - charts and diagrams
 
