@@ -61,7 +61,7 @@
 
 * [Xamarin.Essentials: Geocoding](https://docs.microsoft.com/en-us/xamarin/essentials/geocoding?WT.mc_id=docs-ch9-jamont&tabs=android) The Geocoding class provides APIs to geocode a placemark to a positional coordinates and reverse geocode coordinates to a placemark.
 
-* [Geocoding Video (Xamarin.Essentials API of the Week](https://www.youtube.com/watch?v=ebbB2y_uUYE) Geocoding enables you to geocode a placemark(address)
+* [Geocoding Video (Xamarin.Essentials API of the Week)](https://www.youtube.com/watch?v=ebbB2y_uUYE) Geocoding enables you to geocode a placemark(address)
 
 
 ***
