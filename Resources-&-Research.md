@@ -55,6 +55,13 @@
 
 * [Is it possible to calculate the Time of Flight between two Bluetooth devices?](https://electronics.stackexchange.com/questions/310368/is-it-possible-to-calculate-the-time-of-flight-between-two-bluetooth-devices/310370#310370)
 
+* [Location Services](https://docs.microsoft.com/en-us/xamarin/android/platform/maps-and-location/location) This guide introduces location-awareness in Android applications and illustrates how to get the user's location using the Android Location Service API, as well as the fused location provider available with the Google Location Services API.
+
+* [Xamarin.Essentials: Geolocation](https://docs.microsoft.com/en-us/xamarin/essentials/geolocation?tabs=android) The Geolocation class provides APIs to retrieve the device's current geolocation coordinates.
+
+* [Xamarin.Essentials: Geocoding](https://docs.microsoft.com/en-us/xamarin/essentials/geocoding?WT.mc_id=docs-ch9-jamont&tabs=android) The Geocoding class provides APIs to geocode a placemark to a positional coordinates and reverse geocode coordinates to a placemark.
+
+* [Geocoding Video (Xamarin.Essentials API of the Week](https://www.youtube.com/watch?v=ebbB2y_uUYE)
 ***
 
 ### Technologies
