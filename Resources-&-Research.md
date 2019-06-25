@@ -63,7 +63,7 @@
 
 * [Geocoding Video (Xamarin.Essentials API of the Week)](https://www.youtube.com/watch?v=ebbB2y_uUYE) Geocoding enables you to geocode a placemark(address)
 
-* [Timestamp Class](A Java representation of the SQL TIMESTAMP type(https://docs.microsoft.com/en-us/dotnet/api/java.sql.timestamp)
+* [Timestamp Class](https://docs.microsoft.com/en-us/dotnet/api/java.sql.timestamp)(A Java representation of the SQL TIMESTAMP type)
 
 
 ***
