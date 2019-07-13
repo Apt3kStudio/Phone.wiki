@@ -65,6 +65,8 @@
 
 * [Timestamp Class](https://docs.microsoft.com/en-us/dotnet/api/java.sql.timestamp)- A Java representation of the SQL TIMESTAMP type
 
+* [Gyroscope class](https://docs.microsoft.com/en-us/xamarin/essentials/gyroscope)
+
 * [Speed Distance Time Calculator](https://www.calculatorsoup.com/calculators/math/speed-distance-time-calculator.php)
 ***
 
