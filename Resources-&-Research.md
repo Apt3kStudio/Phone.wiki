@@ -65,7 +65,7 @@
 
 * [Timestamp Class](https://docs.microsoft.com/en-us/dotnet/api/java.sql.timestamp)- A Java representation of the SQL TIMESTAMP type
 
-
+* [Speed Distance Time Calculator](https://www.calculatorsoup.com/calculators/math/speed-distance-time-calculator.php)
 ***
 
 ### Technologies
