@@ -65,7 +65,7 @@
 
 * [Timestamp Class](https://docs.microsoft.com/en-us/dotnet/api/java.sql.timestamp)- A Java representation of the SQL TIMESTAMP type
 
-* [Gyroscope class](https://docs.microsoft.com/en-us/xamarin/essentials/gyroscope)
+* [Gyroscope class](https://docs.microsoft.com/en-us/xamarin/essentials/gyroscope) The Gyroscope class lets you monitor the device's gyroscope sensor which is the rotation around the device's three primary axes.
 
 * [Speed Distance Time Calculator](https://www.calculatorsoup.com/calculators/math/speed-distance-time-calculator.php)
 ***
