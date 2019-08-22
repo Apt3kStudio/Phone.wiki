@@ -1,4 +1,6 @@
 ### Important Topics
+* [History of Smartwatch](https://en.wikipedia.org/wiki/Smartwatch)
+
 * [Understanding Mobile Apps](https://www.consumer.ftc.gov/articles/0018-understanding-mobile-apps)
 
 * [The ABC of Android Wear applications](https://www.codeproject.com/Articles/1031743/The-ABC-of-Android-Wear-applications)
