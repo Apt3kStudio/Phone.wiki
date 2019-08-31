@@ -65,7 +65,7 @@ Find my phone Release
 
 > - [ ] **SMS Feature**
 
-> - [ ] #54  [Documentation ](https://docs.microsoft.com/en-us/xamarin/essentials/sms)
+> - [x] #54  [Documentation ](https://docs.microsoft.com/en-us/xamarin/essentials/sms)
 > - [ ] Friend and family send SMS.
 
 > - [ ] **vibration  Feature**
