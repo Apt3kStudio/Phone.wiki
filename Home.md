@@ -1,7 +1,7 @@
 Web App/Port:
 [Home](https://apt3k.azurewebsites.net/)
 
-[Old site](http://apt3kwebportal.azurewebsites.net/) - This is on Dioscae acct and need to be deleted 
+[Old site](http://apt3kwebportal.azurewebsites.net/) - This is on Dioscar acct and need to be deleted 
 |
 ***
 Workflowy: 
