@@ -58,3 +58,26 @@ When a client computer requests information from the server, the request and res
 ![A visual presentation of a network read transaction.](https://manuals.gfi.com/en/exinda/help/content/resources/images/exos/aps/trans-read.png)
 
 A visual presentation of a network read transaction
+
+_Network Delay for Read Request (N1)_
+* The client sends a request to the server.
+* When the request passes through the Exinda, the time stamp is noted as the beginning of the request (t1).
+* When the end of the request passes through the Exinda, the time stamp is noted (t2). t2 - t1 = The amount of time it takes the client request to pass through the Exinda appliance.
+The server receives the complete client request.
+
+_Server Delay for Read Request (S)_
+* After the server receives a request from the client, the server takes some time to process the request. This is the Server delay (S).
+
+_Network Delay for Read Response (N2)_
+* The server’s response to the client request is sent, and may be sent in a number of packets.
+* When the first response passes through the Exinda, the time stamp is noted (t3).
+* When the end of the last response passes through the Exinda, the time stamp is noted (t4). t4 – t3 = The amount of time it takes the data requested by the client to pass through the Exinda appliance.
+* The client receives the data requested from the server.
+
+_Total Time for Read Transaction_
+
+The total transaction time for a Read transaction is calculated as Transaction time = N1 + S + N2 where:
+
+* N1 = ½ RTTclient + (t2 – t1) + ½ RTTserver
+* S = (t3 – t2) – RTTserver
+* N2 = ½ RTTserver + (t4 – t3) + ½ RTTclient
