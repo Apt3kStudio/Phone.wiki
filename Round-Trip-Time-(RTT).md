@@ -11,4 +11,3 @@ As each packet is intercepted by the Exinda appliance, it is time stamped with a
 The following diagram illustrates how the round trip time is calculated:
 
 ![RTT](https://manuals.gfi.com/en/exinda/help/content/resources/images/exos/aps/round-trip-time-full.png)
-[...[map](https://manuals.gfi.com/en/exinda/help/content/resources/images/exos/aps/round-trip-time-full.png)](https://manuals.gfi.com/en/exinda/help/content/resources/images/exos/aps/round-trip-time-full.png)
