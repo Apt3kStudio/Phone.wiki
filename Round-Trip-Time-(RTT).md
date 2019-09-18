@@ -1,4 +1,4 @@
-**Calculating Network Performance Metrics**
+## Calculating Network Performance Metrics
 
 A transaction is defined as a client request followed by a server reply, including both TCP and UDP flows. With each read and write transaction between a client and a server, the following values are measured and used to calculate how long the transaction takes to complete:
 
@@ -9,11 +9,7 @@ A transaction is defined as a client request followed by a server reply, includi
 * Network Jitter— measures the variability of the network delay time. This is expressed as a multiple of one standard deviation.
 * Packet Loss— measures when one or more packets within a transmission are successfully sent, but fail to arrive at the destination.
 
-
-
-
-**Calculating RTT**
-
+## Calculating RTT
 Round Trip Time (RTT) is the measure of how long it takes for a very small packet to travel across the network and for an acknowledgment of that packet to be returned.
 
 Consider the typical topology where an Exinda appliance is positioned between the client and the server.
@@ -37,9 +33,7 @@ Average RTT:
 * Average Client RTT = (RTTc1 + RTTc2)/2
 * Average Total RTT = avRTTs + avRTTc
 
-
-
-**Normalizing Transaction Delay Metrics**
+## Normalizing Transaction Delay Metrics
 
 To create accurate comparisons of the network delay experienced by a transaction, the appliance must analyze packets of the same size (normalized). All other factors being equal, the transaction delays should increase with the amount of data transferred or the transaction size.
 
@@ -51,7 +45,7 @@ NOTE
 > Due to the nature of normalization, protocols that naturally use very small sized packets (like RDP and Citrix) will produce APM values higher than the real ones given such that the results are being multiplied by 1024. The number of bytes used to normalize the calculation of the network delay during a transaction can be configured through the CLI, as well as disabling normalization altogether. For more information refer to CLI: APM.
 
 
-**Calculating Network And Server Delay In A Read Transaction**
+## Calculating Network And Server Delay In A Read Transaction
 
 When a client computer requests information from the server, the request and response are tracked to determine how long it takes for the client to send the request, and the server to send the requested data back to the client. The diagram below shows the flow of information between the client, the Exinda appliance, and the server, and identifies the points in the transaction where time stamps are acquired.
 
@@ -81,3 +75,20 @@ The total transaction time for a Read transaction is calculated as Transaction t
 * N1 = ½ RTTclient + (t2 – t1) + ½ RTTserver
 * S = (t3 – t2) – RTTserver
 * N2 = ½ RTTserver + (t4 – t3) + ½ RTTclient
+
+
+## Calculating Network Efficiency Using Packet Loss And Retransmitted Data
+
+Packet loss occurs when one or more packets within a transmission are successfully sent, but fail to arrive at the destination. Packet loss can be caused by a variety of factors including network congestion, faulty network components such as hardware or drivers, or corrupted packets within the transmission. If the transmission experiences packet loss, it may cause the following:
+
+* Jitter in video conferences
+* Gaps in audio during VoIP communications
+* Performance issues when streaming media
+
+To recover from packet loss, data must be retransmitted to the destination to complete requests successfully. The amount of data retransmitted per flow is used to calculate the Network Efficiency metric.
+
+* Efficiency = 100% * (transferred - retransmitted) / transferred
+* Network Loss = 100 - Efficiency
+
+NOTE
+``Network loss, not efficiency, is used when calculating APS.
