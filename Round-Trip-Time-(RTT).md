@@ -47,7 +47,7 @@ NOTE
 
 ## Calculating Network And Server Delay In A Read Transaction
 
-When a client computer requests information from the server, the request and response are tracked to determine how long it takes for the client to send the request, and the server to send the requested data back to the client. The diagram below shows the flow of information between the client, the Exinda appliance, and the server, and identifies the points in the transaction where time stamps are acquired.
+When a client computer requests information from the server, the request and response are tracked to determine how long it takes for the client to send the request, and the server to send the requested data back to the client. The diagram below shows the flow `(the network traffic between network objects)` of information between the client, the Exinda appliance, and the server, and identifies the points in the transaction where time stamps are acquired.
 
 ![A visual presentation of a network read transaction.](https://manuals.gfi.com/en/exinda/help/content/resources/images/exos/aps/trans-read.png)
 
@@ -76,6 +76,36 @@ The total transaction time for a Read transaction is calculated as Transaction t
 * S = (t3 – t2) – RTTserver
 * N2 = ½ RTTserver + (t4 – t3) + ½ RTTclient
 
+## Calculating Network And Server Delay In A Write Transaction
+
+When a client computer sends information to be written to the server, the request and response are tracked to determine how long it takes for the client to send the data to the server, and the server to send an acknowledgment of receiving the data back to the client. The diagram below shows the flow `(the network traffic between network objects)` of information between the client, the Exinda appliance, and the server, and identifies the points in the transaction where time stamps are acquired.
+
+![A visual representation of a network write transaction.](https://manuals.gfi.com/en/exinda/help/content/resources/images/exos/aps/trans-write.png)
+
+A visual representation of a network write transaction
+
+_Network Delay for Write Request (N1)_
+* The client sends data to be written on the server, and may be sent in a number of packets.
+* When the first data packet starts passing through the Exinda, the time stamp is noted as the beginning of the packet (t1).
+* When the end of the last data packet passes through the Exinda, the time stamp is noted (t2).t2 – t1 = The amount of time it takes the client to send data through the Exinda appliance.
+* The server receives all the data from the client.
+
+_Server Delay for Write Request (S)_
+* There is a very small delay between receiving the data from the client and the acknowledgement that is sent from the Server back to the client. This is the Server delay (S).
+
+_Network Delay for Write Response (N2)_
+* The server’s acknowledgment response to the client that the data has been received is sent.
+* When the response passes through the Exinda, the time stamp is noted (t3).
+* When the end of the response passes through the Exinda, the time stamp is noted (t4). t4 – t3 = The amount of time it takes the server response to pass through the Exinda appliance.
+* The client receives the response from the server.
+
+_Total Time for Write Transaction_
+The total transaction time for a Write transaction is calculated as Transaction time = N1 + S + N2 where:
+* N1 = ½ RTTclient + (t2 – t1) + ½ RTTserver
+* S = (t3 – t2) – RTTserver
+* N2 = ½ RTTserver + (t4 – t3) + ½ RTTclient
+
+
 
 ## Calculating Network Efficiency Using Packet Loss And Retransmitted Data
 
@@ -85,10 +115,10 @@ Packet loss occurs when one or more packets within a transmission are successful
 * Gaps in audio during VoIP communications
 * Performance issues when streaming media
 
-To recover from packet loss, data must be retransmitted to the destination to complete requests successfully. The amount of data retransmitted per flow is used to calculate the Network Efficiency metric.
+To recover from packet loss, data must be retransmitted to the destination to complete requests successfully. The amount of data retransmitted per flow `(the network traffic between network objects)` is used to calculate the Network Efficiency metric.
 
 * Efficiency = 100% * (transferred - retransmitted) / transferred
 * Network Loss = 100 - Efficiency
 
 NOTE
-> Network loss, not efficiency, is used when calculating APS.
+> Network loss, not efficiency, is used when calculating Application Performance Score (APS).
