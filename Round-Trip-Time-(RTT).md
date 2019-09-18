@@ -11,3 +11,19 @@ As each packet is intercepted by the Exinda appliance, it is time stamped with a
 The following diagram illustrates how the round trip time is calculated:
 
 ![RTT](https://manuals.gfi.com/en/exinda/help/content/resources/images/exos/aps/round-trip-time-full.png)
+
+Server RTT:
+
+RTTs1 = t2 - t1
+RTTs2 = t5 - t4
+Client RTT:
+
+RTTc1 = t3 - t2
+RTTc2 = t7 - t6
+Average RTT:
+
+Average Server RTT = (RTTs1 + RTTs2)/2
+
+Average Client RTT = (RTTc1 + RTTc2)/2
+
+Average Total RTT = avRTTs + avRTTc
