@@ -11,6 +11,7 @@ A transaction is defined as a client request followed by a server reply, includi
 
 
 
+
 **Calculating RTT**
 
 Round Trip Time (RTT) is the measure of how long it takes for a very small packet to travel across the network and for an acknowledgment of that packet to be returned.
@@ -37,6 +38,7 @@ Average RTT:
 * Average Total RTT = avRTTs + avRTTc
 
 
+
 **Normalizing Transaction Delay Metrics**
 
 To create accurate comparisons of the network delay experienced by a transaction, the appliance must analyze packets of the same size (normalized). All other factors being equal, the transaction delays should increase with the amount of data transferred or the transaction size.
@@ -46,5 +48,12 @@ To make the APS score independent of transaction size, the transaction delay met
 Normalized Network Delay = Total Network delay * 1024 / transaction bytes
 
 NOTE
-
 > Due to the nature of normalization, protocols that naturally use very small sized packets (like RDP and Citrix) will produce APM values higher than the real ones given such that the results are being multiplied by 1024. The number of bytes used to normalize the calculation of the network delay during a transaction can be configured through the CLI, as well as disabling normalization altogether. For more information refer to CLI: APM.
+
+
+**Calculating Network And Server Delay In A Read Transaction**
+
+When a client computer requests information from the server, the request and response are tracked to determine how long it takes for the client to send the request, and the server to send the requested data back to the client. The diagram below shows the flow of information between the client, the Exinda appliance, and the server, and identifies the points in the transaction where time stamps are acquired.
+
+![A visual presentation of a network read transaction.](https://manuals.gfi.com/en/exinda/help/content/exos/how-stuff-works/netwrk_svr-delay-read-transaction.htm)
+
