@@ -70,6 +70,7 @@ _Network Delay for Read Response (N2)_
 
 _Total Time for Read Transaction_
 
+
 The total transaction time for a Read transaction is calculated as Transaction time = N1 + S + N2 where:
 
 * N1 = ½ RTTclient + (t2 – t1) + ½ RTTserver
@@ -100,6 +101,7 @@ _Network Delay for Write Response (N2)_
 * The client receives the response from the server.
 
 _Total Time for Write Transaction_
+
 The total transaction time for a Write transaction is calculated as Transaction time = N1 + S + N2 where:
 * N1 = ½ RTTclient + (t2 – t1) + ½ RTTserver
 * S = (t3 – t2) – RTTserver
