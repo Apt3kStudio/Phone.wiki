@@ -91,4 +91,4 @@ To recover from packet loss, data must be retransmitted to the destination to co
 * Network Loss = 100 - Efficiency
 
 NOTE
-``Network loss, not efficiency, is used when calculating APS.
+> Network loss, not efficiency, is used when calculating APS.
