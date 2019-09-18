@@ -55,9 +55,6 @@ NOTE
 
 When a client computer requests information from the server, the request and response are tracked to determine how long it takes for the client to send the request, and the server to send the requested data back to the client. The diagram below shows the flow of information between the client, the Exinda appliance, and the server, and identifies the points in the transaction where time stamps are acquired.
 
+![A visual presentation of a network read transaction.](https://manuals.gfi.com/en/exinda/help/content/resources/images/exos/aps/trans-read.png)
 
-![A visual presentation of a network read transaction](https://manuals.gfi.com/en/exinda/help/content/exos/how-stuff-works/netwrk_svr-delay-read-transaction.htm)
-
-![Delay](https://manuals.gfi.com/en/exinda/help/content/exos/how-stuff-works/netwrk_svr-delay-read-transaction.htm)
-
-[Delay ](https://manuals.gfi.com/en/exinda/help/content/exos/how-stuff-works/netwrk_svr-delay-read-transaction.htm)
+A visual presentation of a network read transaction
