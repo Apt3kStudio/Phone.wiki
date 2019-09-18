@@ -1,8 +1,19 @@
-Round Trip Time (RTT) is the measure of how long it takes for a very small packet to travel across the network and for an acknowledgment of that packet to be returned.
+**Calculating Network Performance Metrics**
+
+A transaction is defined as a client request followed by a server reply, including both TCP and UDP flows. With each read and write transaction between a client and a server, the following values are measured and used to calculate how long the transaction takes to complete:
+
+* Round Trip Time — the time taken for a very small packet to travel across the network and return
+* Network Delay— the overall time taken for data to cross from a client to a server, or from the server to a client.
+* Server Delay— the time taken for a server to respond to a request.
+* Total Transaction Delay— The time taken for data to cross the network from a client to the server and back. Unlike round trip time, this could include large packets and could result in multiple packets being sent to the server, or received from the server.
+* Network Jitter— measures the variability of the network delay time. This is expressed as a multiple of one standard deviation.
+* Packet Loss— measures when one or more packets within a transmission are successfully sent, but fail to arrive at the destination.
 
 
 
 **Calculating RTT**
+
+Round Trip Time (RTT) is the measure of how long it takes for a very small packet to travel across the network and for an acknowledgment of that packet to be returned.
 
 Consider the typical topology where an Exinda appliance is positioned between the client and the server.
 
@@ -13,17 +24,27 @@ The following diagram illustrates how the round trip time is calculated:
 ![RTT](https://manuals.gfi.com/en/exinda/help/content/resources/images/exos/aps/round-trip-time-full.png)
 
 Server RTT:
+* RTTs1 = t2 - t1
+* RTTs2 = t5 - t4
 
-RTTs1 = t2 - t1
-RTTs2 = t5 - t4
 Client RTT:
+* RTTc1 = t3 - t2
+* RTTc2 = t7 - t6
 
-RTTc1 = t3 - t2
-RTTc2 = t7 - t6
 Average RTT:
+* Average Server RTT = (RTTs1 + RTTs2)/2
+* Average Client RTT = (RTTc1 + RTTc2)/2
+* Average Total RTT = avRTTs + avRTTc
 
-Average Server RTT = (RTTs1 + RTTs2)/2
 
-Average Client RTT = (RTTc1 + RTTc2)/2
+**Normalizing Transaction Delay Metrics**
 
-Average Total RTT = avRTTs + avRTTc
+To create accurate comparisons of the network delay experienced by a transaction, the appliance must analyze packets of the same size (normalized). All other factors being equal, the transaction delays should increase with the amount of data transferred or the transaction size.
+
+To make the APS score independent of transaction size, the transaction delay metrics are normalized using a constant of 1024 bytes. The normalized network delay is calculated as follows:
+
+Normalized Network Delay = Total Network delay * 1024 / transaction bytes
+
+NOTE
+
+> Due to the nature of normalization, protocols that naturally use very small sized packets (like RDP and Citrix) will produce APM values higher than the real ones given such that the results are being multiplied by 1024. The number of bytes used to normalize the calculation of the network delay during a transaction can be configured through the CLI, as well as disabling normalization altogether. For more information refer to CLI: APM.
