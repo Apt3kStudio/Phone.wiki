@@ -57,3 +57,5 @@ When a client computer requests information from the server, the request and res
 
 
 ![A visual presentation of a network read transaction](https://manuals.gfi.com/en/exinda/help/content/exos/how-stuff-works/netwrk_svr-delay-read-transaction.htm)
+
+![Delay](https://manuals.gfi.com/en/exinda/help/content/exos/how-stuff-works/netwrk_svr-delay-read-transaction.htm)
