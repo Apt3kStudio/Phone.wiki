@@ -29,6 +29,9 @@
 
 * [Wi-Fi](https://source.android.com/devices/tech/connect/wifi-overview)
 
+* [Everything You Need to Know About 802.11mc also known as Wi-Fi Round Trip Time (RTT)](https://www.netspotapp.com/everything-about-802-11mc.html)
+
+
 ***
 
 ### Apps samples
