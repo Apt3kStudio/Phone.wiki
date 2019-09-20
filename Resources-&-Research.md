@@ -31,6 +31,9 @@
 
 * [Everything You Need to Know About 802.11mc also known as Wi-Fi Round Trip Time (RTT) / NetSpot: Wi-Fi Site Surveys, Analysis, Troubleshooting](https://www.netspotapp.com/everything-about-802-11mc.html)
 
+* [What is the difference between a chronograph and a chronometer?](https://blog.crownandcaliber.com/what-is-the-difference-between-a-chronometer-and-a-chronograph/) 
+
+* [Multilateration](https://www.sciencedirect.com/topics/engineering/multilateration) - A technique that estimates the location of a wireless emitter, and the target position is determined by the time difference between signals arriving at multiple base stations in MLAT system
 
 ***
 
