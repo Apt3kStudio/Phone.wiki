@@ -124,3 +124,5 @@ To recover from packet loss, data must be retransmitted to the destination to co
 
 NOTE
 > Network loss, not efficiency, is used when calculating Application Performance Score (APS).
+
+[Original Post from Exinda Network Orchestrator](https://manuals.gfi.com/en/exinda/help/content/exos/how-stuff-works/network-performance-metrics.htm#)
