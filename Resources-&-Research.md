@@ -25,6 +25,10 @@
 
 * [Create and Run Your First Smart Watch App in 5 Minutes](https://www.codeproject.com/Tips/1031625/Create-and-Run-Your-First-Smart-Watch-App-in-Min)
 
+* [Bluetooth and NFC](https://source.android.com/devices/bluetooth)
+
+* [Wi-Fi](https://source.android.com/devices/tech/connect/wifi-overview)
+
 ***
 
 ### Apps samples
