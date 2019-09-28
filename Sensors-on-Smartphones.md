@@ -56,5 +56,5 @@ Accelerometers are also utilized for enriching the gaming controls (navigating b
 
 Popular mobile phone feature based on an accelerometer include:
 
-• Turn-to-mute. Allows a user to mute an incoming call, silence an alarm or pause the mobile music player simply by turning the device face down
-• Raise-to-wake. When the phone is lifted the screen is turned on automatically
+* Turn-to-mute. Allows a user to mute an incoming call, silence an alarm or pause the mobile music player simply by turning the device face down
+* Raise-to-wake. When the phone is lifted the screen is turned on automatically
