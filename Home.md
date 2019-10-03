@@ -1,3 +1,8 @@
+
+***
+[Home](#) |
+[Distance and Metrix](https://github.com/Apt3kStudio/Phone/wiki/Distance-and-Metrix)
+***
 Web App/Port:
 [Home](https://apt3k.azurewebsites.net/)
 
