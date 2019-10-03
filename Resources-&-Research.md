@@ -93,9 +93,9 @@ At close proximity of about 1 meter, you can expect to see distance estimates be
 * [Google Fit Bluetooth Sensors API](https://www.programmableweb.com/api/google-fit-bluetooth-sensors): The Google Fit Bluetooth Sensors API balances the energy of a Bluetooth by finding BLE devices. With the API, developers can find available devices, claim a device, and release a device. Bluetooth Low Energy (BLE) is designed to provide significantly lower power consumption. This allows Android apps to communicate with BLE devices that have stricter power requirements, such as proximity sensors, heart rate monitors, and fitness devices.
 
 
-## Inertial Measurement Unit (IMU), Sensors,Formula and more
+## Inertial Measurement Unit (IMU), Sensors, Formula and more
 
-[Magnetic Declination Offset, Compass Declination and True North](http://www.compassdude.com/compass-declination.php)
+[Magnetic Declination Offset, Compass Declination and finding True North](http://www.compassdude.com/compass-declination.php)
 * [Magnetic Field Calculators](https://www.ngdc.noaa.gov/geomag/calculators/magcalc.shtml#declination)
 
 [Madgwick AHRS algorithm Android implementation](https://stackoverflow.com/questions/49347618/madgwick-ahrs-algorithm-android-implementation) - example coding and formula/algorithm and different suggestions on how to correct sensor drift and their offset with different filters.
