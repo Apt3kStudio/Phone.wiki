@@ -91,3 +91,9 @@ At close proximity of about 1 meter, you can expect to see distance estimates be
 * [Sonar](https://www.exploratorium.edu/theworld/sonar/sonar.html): How does sonar work and [Why is sonar and not radar used in water for tracking objects at greater depths?](https://www.quora.com/Why-is-sonar-and-not-radar-used-in-water-for-tracking-objects-at-greater-depths): Sonar is simply making use of an echo. When an animal or machine makes a noise, it sends sound waves into the environment around it. Those waves bounce off nearby objects, and some of them reflect back to the object that made the noise.
 
 * [Google Fit Bluetooth Sensors API](https://www.programmableweb.com/api/google-fit-bluetooth-sensors): The Google Fit Bluetooth Sensors API balances the energy of a Bluetooth by finding BLE devices. With the API, developers can find available devices, claim a device, and release a device. Bluetooth Low Energy (BLE) is designed to provide significantly lower power consumption. This allows Android apps to communicate with BLE devices that have stricter power requirements, such as proximity sensors, heart rate monitors, and fitness devices.
+
+
+## Inertial Measurement Unit (IMU), Sensors,Formula and more
+
+[Magnetic Declination Offset, Compass Declination and True North](http://www.compassdude.com/compass-declination.php)
+* [Magnetic Field Calculators](https://www.ngdc.noaa.gov/geomag/calculators/magcalc.shtml#declination)
