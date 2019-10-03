@@ -97,3 +97,6 @@ At close proximity of about 1 meter, you can expect to see distance estimates be
 
 [Magnetic Declination Offset, Compass Declination and True North](http://www.compassdude.com/compass-declination.php)
 * [Magnetic Field Calculators](https://www.ngdc.noaa.gov/geomag/calculators/magcalc.shtml#declination)
+
+[Madgwick AHRS algorithm Android implementation](https://stackoverflow.com/questions/49347618/madgwick-ahrs-algorithm-android-implementation) - example coding and formula/algorithm and different suggestions on how to correct sensor drift and their offset with different filters.
+
