@@ -100,3 +100,7 @@ At close proximity of about 1 meter, you can expect to see distance estimates be
 
 [Madgwick AHRS algorithm Android implementation](https://stackoverflow.com/questions/49347618/madgwick-ahrs-algorithm-android-implementation) - example coding and formula/algorithm and different suggestions on how to correct sensor drift and their offset with different filters.
 
+Magnetometer Calibration
+* [Simple Manual Magnetometer Calibration](https://www.instructables.com/id/Simple-Manual-Magnetometer-Calibration/) using both the XLoBorg from Piborg, and the MPU-9150, but the principles can easily be adapted to other devices.
+* [How to Calibrate your Magnetometer using the Pmods CMPS2](https://blog.digilentinc.com/how-to-calibrate-your-magnetometer-tutorial/)  The Pmod CMPS2 uses the I2C communication protocol so instructions were given in psuedo code for an I2C controller.
+* [Simple and Effective Magnetometer Calibration using a MPU9250 9 DoF motion sensor in GitHub](https://github.com/kriswiner/MPU6050/wiki/Simple-and-Effective-Magnetometer-Calibration)
