@@ -1,5 +1,7 @@
 Smartphones today come with a wealth of sensors to facilitate a better user experience, provide apps with enhanced information about the world around the phone and provide robust and increased battery life.
 
+![](https://amyingramblog.files.wordpress.com/2016/03/screen-shot-2016-02-29-at-9-59-43-pm.png)
+
 # Type of Sensors:
 
 **1. Proximity Sensor**
