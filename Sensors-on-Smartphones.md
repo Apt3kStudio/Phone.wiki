@@ -18,7 +18,7 @@ With an accelerometer you can either get a really "noisy" info output that is re
 
 Accelerometers are also used to provide 'steps' information for a vendors 'health' application.
 
-**3. Digital compass**
+**3. Digital compass / Magnetometer**
 
 The digital compass that's usually based on a sensor called the magnetometer and provides mobile phones with a simple orientation in relation to the Earth's magnetic field. As a result, your phone always knows which way is North so it can auto rotate your digital maps depending on your physical orientation.
 
