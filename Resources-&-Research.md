@@ -80,6 +80,9 @@
 * [Gyroscope class](https://docs.microsoft.com/en-us/xamarin/essentials/gyroscope) The Gyroscope class lets you monitor the device's gyroscope sensor which is the rotation around the device's three primary axes.
 
 * [Speed Distance Time Calculator](https://www.calculatorsoup.com/calculators/math/speed-distance-time-calculator.php)
+
+* [How Do Smartphones Know Which Is The Right Side Up? Accelerometers](https://www.scienceabc.com/innovation/smartphones-change-orientation-horizontal-landscape-gravity-sensor-accelerometer.html)
+
 ***
 
 ### Technologies
