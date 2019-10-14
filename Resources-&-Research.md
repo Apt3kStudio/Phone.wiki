@@ -105,6 +105,8 @@ At close proximity of about 1 meter, you can expect to see distance estimates be
 
 [Open source IMU and AHRS algorithms](https://x-io.co.uk/open-source-imu-and-ahrs-algorithms/) IMU and AHRS sensor fusion algorithm and camera stabilisation application demo videos on YouTube. The algorithm source code is available in C, C# and MATLAB
 
+[A New Quaternion-Based Kalman Filter for Real-Time Attitude Estimation Using the Two-Step Geometrically-Intuitive Correction Algorithm](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5621018/)
+
 Magnetometer Calibration
 * [Simple Manual Magnetometer Calibration](https://www.instructables.com/id/Simple-Manual-Magnetometer-Calibration/) using both the XLoBorg from Piborg, and the MPU-9150, but the principles can easily be adapted to other devices.
 * [How to Calibrate your Magnetometer using the Pmods CMPS2](https://blog.digilentinc.com/how-to-calibrate-your-magnetometer-tutorial/)  The Pmod CMPS2 uses the I2C communication protocol so instructions were given in psuedo code for an I2C controller.
