@@ -109,13 +109,13 @@ At close proximity of about 1 meter, you can expect to see distance estimates be
 
 [An efficient orientation filter for inertial and inertial/magnetic sensor arrays by Sebastian O.H. Madgwick](https://x-io.co.uk/res/doc/madgwick_internal_report.pdf) A complete use of MARG Sensors to get precise orientation 
 
-[ Location Inference using Accelerometers on Smartphones](https://netsec.ethz.ch/publications/papers/han_ACComplice_comsnets12.pdf)
+[ Location Inference using Accelerometers on Smartphones](https://netsec.ethz.ch/publications/papers/han_ACComplice_comsnets12.pdf) - The security and privacy risks posed by smartphone
+sensors such as microphones and cameras have been well documented. However, the importance of accelerometers have been
+largely ignored.
 
-[Probabilistic Inertial Navigation (ProbIN)](https://netsec.ethz.ch/publications/papers/han_ACComplice_comsnets12.pdf) - a probabilistic dead reckoning method. 
+[Probabilistic Inertial Navigation (ProbIN)](https://netsec.ethz.ch/publications/papers/han_ACComplice_comsnets12.pdf) - a probabilistic dead reckoning method. We developed ProbIN to estimate a user’s indoor location using inertial and magnetic sensors when GPS signals are not available. We show that accelerometer readings can be used to infer the trajectory and starting point of an individual who is driving
 
 Magnetometer Calibration
 * [Simple Manual Magnetometer Calibration](https://www.instructables.com/id/Simple-Manual-Magnetometer-Calibration/) using both the XLoBorg from Piborg, and the MPU-9150, but the principles can easily be adapted to other devices.
-* [How to Calibrate your Magnetometer using the Pmods CMPS2](https://blog.digilentinc.com/how-to-calibrate-your-magnetometer-tutorial/)  The Pmod CMPS2 uses the I2C communication protocol so instructions were given in psuedo code for an I2C controller.  We developed ProbIN to estimate a user’s indoor location
-using inertial and magnetic sensors when GPS signals are not
-available
+* [How to Calibrate your Magnetometer using the Pmods CMPS2](https://blog.digilentinc.com/how-to-calibrate-your-magnetometer-tutorial/)  The Pmod CMPS2 uses the I2C communication protocol so instructions were given in psuedo code for an I2C controller.  
 * [Simple and Effective Magnetometer Calibration using a MPU9250 9 DoF motion sensor in GitHub](https://github.com/kriswiner/MPU6050/wiki/Simple-and-Effective-Magnetometer-Calibration)
