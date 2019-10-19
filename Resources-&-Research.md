@@ -109,6 +109,8 @@ At close proximity of about 1 meter, you can expect to see distance estimates be
 
 [An efficient orientation filter for inertial and inertial/magnetic sensor arrays by Sebastian O.H. Madgwick](https://x-io.co.uk/res/doc/madgwick_internal_report.pdf) A complete use of MARG Sensors to get precise orientation 
 
+[ Location Inference using Accelerometers on Smartphones](https://netsec.ethz.ch/publications/papers/han_ACComplice_comsnets12.pdf)
+
 Magnetometer Calibration
 * [Simple Manual Magnetometer Calibration](https://www.instructables.com/id/Simple-Manual-Magnetometer-Calibration/) using both the XLoBorg from Piborg, and the MPU-9150, but the principles can easily be adapted to other devices.
 * [How to Calibrate your Magnetometer using the Pmods CMPS2](https://blog.digilentinc.com/how-to-calibrate-your-magnetometer-tutorial/)  The Pmod CMPS2 uses the I2C communication protocol so instructions were given in psuedo code for an I2C controller.
