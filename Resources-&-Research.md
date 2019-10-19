@@ -109,11 +109,9 @@ At close proximity of about 1 meter, you can expect to see distance estimates be
 
 [An efficient orientation filter for inertial and inertial/magnetic sensor arrays by Sebastian O.H. Madgwick](https://x-io.co.uk/res/doc/madgwick_internal_report.pdf) A complete use of MARG Sensors to get precise orientation 
 
-[ Location Inference using Accelerometers on Smartphones](https://netsec.ethz.ch/publications/papers/han_ACComplice_comsnets12.pdf) - The security and privacy risks posed by smartphone
-sensors such as microphones and cameras have been well documented. However, the importance of accelerometers have been
-largely ignored.
+[ Location Inference using Accelerometers on Smartphones](https://netsec.ethz.ch/publications/papers/han_ACComplice_comsnets12.pdf) - The security and privacy risks posed by smartphone sensors such as microphones and cameras have been well documented. However, the importance of accelerometers have been largely ignored. We show that accelerometer readings can be used to infer the trajectory and starting point of an individual who is driving
 
-[Probabilistic Inertial Navigation (ProbIN)](https://netsec.ethz.ch/publications/papers/han_ACComplice_comsnets12.pdf) - a probabilistic dead reckoning method. We developed ProbIN to estimate a user’s indoor location using inertial and magnetic sensors when GPS signals are not available. We show that accelerometer readings can be used to infer the trajectory and starting point of an individual who is driving
+[Probabilistic Inertial Navigation (ProbIN)](https://netsec.ethz.ch/publications/papers/han_ACComplice_comsnets12.pdf) - a probabilistic dead reckoning method. We developed ProbIN to estimate a user’s indoor location using inertial and magnetic sensors when GPS signals are not available. 
 
 Magnetometer Calibration
 * [Simple Manual Magnetometer Calibration](https://www.instructables.com/id/Simple-Manual-Magnetometer-Calibration/) using both the XLoBorg from Piborg, and the MPU-9150, but the principles can easily be adapted to other devices.
