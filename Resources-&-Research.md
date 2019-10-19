@@ -111,7 +111,11 @@ At close proximity of about 1 meter, you can expect to see distance estimates be
 
 [ Location Inference using Accelerometers on Smartphones](https://netsec.ethz.ch/publications/papers/han_ACComplice_comsnets12.pdf)
 
+[Probabilistic Inertial Navigation (ProbIN)](https://netsec.ethz.ch/publications/papers/han_ACComplice_comsnets12.pdf) - a probabilistic dead reckoning method. 
+
 Magnetometer Calibration
 * [Simple Manual Magnetometer Calibration](https://www.instructables.com/id/Simple-Manual-Magnetometer-Calibration/) using both the XLoBorg from Piborg, and the MPU-9150, but the principles can easily be adapted to other devices.
-* [How to Calibrate your Magnetometer using the Pmods CMPS2](https://blog.digilentinc.com/how-to-calibrate-your-magnetometer-tutorial/)  The Pmod CMPS2 uses the I2C communication protocol so instructions were given in psuedo code for an I2C controller.
+* [How to Calibrate your Magnetometer using the Pmods CMPS2](https://blog.digilentinc.com/how-to-calibrate-your-magnetometer-tutorial/)  The Pmod CMPS2 uses the I2C communication protocol so instructions were given in psuedo code for an I2C controller.  We developed ProbIN to estimate a user’s indoor location
+using inertial and magnetic sensors when GPS signals are not
+available
 * [Simple and Effective Magnetometer Calibration using a MPU9250 9 DoF motion sensor in GitHub](https://github.com/kriswiner/MPU6050/wiki/Simple-and-Effective-Magnetometer-Calibration)
